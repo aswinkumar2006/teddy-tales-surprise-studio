@@ -1,0 +1,3 @@
+- [ ] Build and verify the birthday surprise screens and interactions.
+- [ ] Wait for Divya's 10 photo numbers from the numbered contact sheet, then wire those photos into the slideshow.
+- [ ] Verify photo navigation and the complete flow in the mobile browser.
