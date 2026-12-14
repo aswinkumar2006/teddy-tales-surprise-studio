@@ -1,3 +1,3 @@
-- [ ] Build and verify the birthday surprise screens and interactions.
-- [ ] Wait for Divya's 10 photo numbers from the numbered contact sheet, then wire those photos into the slideshow.
+- [ ] Finish the birthday surprise within the user's two-credit limit; avoid optional paid work.
+- [ ] Wire the ten selected archive photos into the slideshow and finish all four screens.
 - [ ] Verify photo navigation and the complete flow in the mobile browser.
