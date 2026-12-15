@@ -1,3 +1,1 @@
-- [ ] Finish the birthday surprise within the user's two-credit limit; avoid optional paid work.
-- [ ] Wire the ten selected archive photos into the slideshow and finish all four screens.
-- [ ] Verify photo navigation and the complete flow in the mobile browser.
+No open tasks.

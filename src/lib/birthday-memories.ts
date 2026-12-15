@@ -1,13 +1,13 @@
-import memory01 from "../assets/memory-01.webp.asset.json";
-import memory02 from "../assets/memory-02.webp.asset.json";
-import memory03 from "../assets/memory-03.webp.asset.json";
-import memory04 from "../assets/memory-04.webp.asset.json";
-import memory05 from "../assets/memory-05.webp.asset.json";
-import memory06 from "../assets/memory-06.webp.asset.json";
-import memory07 from "../assets/memory-07.webp.asset.json";
-import memory08 from "../assets/memory-08.webp.asset.json";
-import memory09 from "../assets/memory-09.webp.asset.json";
-import memory10 from "../assets/memory-10.webp.asset.json";
+import memory01 from "../assets/birthday-memory-01.webp.asset.json";
+import memory02 from "../assets/birthday-memory-02.webp.asset.json";
+import memory03 from "../assets/birthday-memory-03.webp.asset.json";
+import memory04 from "../assets/birthday-memory-04.webp.asset.json";
+import memory05 from "../assets/birthday-memory-05.webp.asset.json";
+import memory06 from "../assets/birthday-memory-06.webp.asset.json";
+import memory07 from "../assets/birthday-memory-07.webp.asset.json";
+import memory08 from "../assets/birthday-memory-08.webp.asset.json";
+import memory09 from "../assets/birthday-memory-09.webp.asset.json";
+import memory10 from "../assets/birthday-memory-10.webp.asset.json";
 
 export const MEMORY_PHOTOS = [
   { src: memory01.url, alt: "Photo memory 1 of 10" },
