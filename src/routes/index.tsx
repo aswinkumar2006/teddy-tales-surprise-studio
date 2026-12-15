@@ -48,6 +48,18 @@ const FLOATING_HEARTS = [
   { id: 7, symbol: "♡", left: 91, delay: 2, duration: 22, size: 27 },
 ];
 
+const FLOATING_GLITTERS = [
+  { id: 1, left: 5, delay: 0, duration: 13, size: 12 },
+  { id: 2, left: 14, delay: 4, duration: 16, size: 17 },
+  { id: 3, left: 25, delay: 8, duration: 14, size: 10 },
+  { id: 4, left: 37, delay: 2, duration: 18, size: 14 },
+  { id: 5, left: 49, delay: 10, duration: 15, size: 11 },
+  { id: 6, left: 61, delay: 5, duration: 17, size: 16 },
+  { id: 7, left: 73, delay: 1, duration: 14, size: 10 },
+  { id: 8, left: 84, delay: 7, duration: 19, size: 15 },
+  { id: 9, left: 95, delay: 3, duration: 16, size: 12 },
+] as const;
+
 type Screen = "intro" | "questions" | "gallery" | "final";
 
 function TeddyBear({ reaction, cake = false }: { reaction: number; cake?: boolean }) {
@@ -143,6 +155,23 @@ function Index() {
             {heart.symbol}
           </span>
         ))}
+        {FLOATING_GLITTERS.map((glitter) => (
+          <span
+            className="floating-glitter"
+            key={glitter.id}
+            style={{
+              left: `${glitter.left}%`,
+              animationDelay: `-${glitter.delay}s`,
+              animationDuration: `${glitter.duration}s`,
+              fontSize: `${glitter.size}px`,
+            }}
+          >
+            ✦
+          </span>
+        ))}
+      </div>
+      <div className="floating-couple" aria-hidden="true">
+        A <span>♥</span> D
       </div>
 
       <div className="surprise-wrap">
