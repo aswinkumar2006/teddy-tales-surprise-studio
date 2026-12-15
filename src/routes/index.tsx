@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useRef, useState, type TouchEvent } from "react";
 
+import { getNextMemoryIndex, MEMORY_PHOTOS } from "../lib/birthday-memories";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -45,14 +47,6 @@ const FLOATING_HEARTS = [
   { id: 6, symbol: "♥", left: 77, delay: 9, duration: 18, size: 15 },
   { id: 7, symbol: "♡", left: 91, delay: 2, duration: 22, size: 27 },
 ];
-
-interface MemoryPhoto {
-  src: string;
-  alt: string;
-}
-
-// The selected 10 photos will be connected here after the photo numbers are confirmed.
-const MEMORY_PHOTOS: MemoryPhoto[] = [];
 
 type Screen = "intro" | "questions" | "gallery" | "final";
 
@@ -109,9 +103,8 @@ function Index() {
   }
 
   function movePhoto(direction: 1 | -1) {
-    if (MEMORY_PHOTOS.length === 0) return;
     setSlideDirection(direction === 1 ? "forward" : "back");
-    setPhotoIndex((value) => (value + direction + MEMORY_PHOTOS.length) % MEMORY_PHOTOS.length);
+    setPhotoIndex((value) => getNextMemoryIndex(value, direction));
   }
 
   function choosePhoto(index: number) {

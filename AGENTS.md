@@ -1,3 +1,5 @@
+Keep birthday slideshow data and wrapping navigation in `src/lib/birthday-memories.ts` so the UI and tests share one source of truth.
+
 <!-- LOVABLE:BEGIN -->
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
